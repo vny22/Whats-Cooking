@@ -173,7 +173,3 @@ External recipe data is provided by [Spoonacular](https://spoonacular.com/food-a
 ## Author
 
 **Vanya Srivastava**
-
-[GitHub](https://github.com/vny22)
-
-
