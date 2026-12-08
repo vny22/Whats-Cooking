@@ -15,6 +15,15 @@ Instead of wondering what to cook, users can enter available ingredients, discov
 - **Responsive Design:** Enjoy the application across desktop and mobile devices.
 - **Error Handling:** Clear feedback for loading issues and unsuccessful requests.
 
+## Screenshots
+
+<img width="958" height="496" alt="image" src="https://github.com/user-attachments/assets/0c8a8d3f-6c34-46e3-a6cf-08cadd1ca25d" />
+
+<img width="946" height="498" alt="image" src="https://github.com/user-attachments/assets/362c50c8-de41-499d-8f52-ddbdad3fc6ae" />
+
+<img width="947" height="499" alt="image" src="https://github.com/user-attachments/assets/c00219eb-5760-45af-8f18-cf8ffc91386a" />
+
+
 ## Tech Stack
 
 | Technology | Purpose |
