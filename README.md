@@ -1,4 +1,4 @@
-'''
+
 # What's Cooking?
 
 **What's Cooking?** is a full-stack recipe discovery application that helps users find recipes based on the ingredients they already have.
