@@ -1,3 +1,4 @@
+'''
 # What's Cooking?
 
 **What's Cooking?** is a full-stack recipe discovery application that helps users find recipes based on the ingredients they already have.
@@ -59,8 +60,8 @@ Follow these steps to run the project locally.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd whats-cooking
+git clone https://github.com/vny22/Whats-Cooking.git
+cd Whats-Cooking
 ```
 
 ### 2. Backend Setup
@@ -173,3 +174,9 @@ External recipe data is provided by [Spoonacular](https://spoonacular.com/food-a
 ## Author
 
 **Vanya Srivastava**
+
+B.Tech Computer Science and Engineering
+
+[GitHub](https://github.com/vny22)
+
+---
