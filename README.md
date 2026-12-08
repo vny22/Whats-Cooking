@@ -167,3 +167,13 @@ External recipe data is provided by [Spoonacular](https://spoonacular.com/food-a
 - Advanced recipe filtering
 - More personalised recipe recommendations
 - Additional cooking and meal-planning features
+
+---
+
+## Author
+
+**Vanya Srivastava**
+
+[GitHub](https://github.com/vny22)
+
+
