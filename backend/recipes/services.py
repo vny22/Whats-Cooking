@@ -5,7 +5,7 @@ from django.conf import settings
 SPOONACULAR_BASE_URL = "https://api.spoonacular.com"
 
 
-def find_recipes_by_ingredients(ingredients, number=3):
+def find_recipes_by_ingredients(ingredients, number=10):
 
     url = f"{SPOONACULAR_BASE_URL}/recipes/findByIngredients"
 
