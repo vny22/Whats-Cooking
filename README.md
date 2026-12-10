@@ -25,8 +25,9 @@ Instead of wondering what to cook, users can enter available ingredients, discov
 <img width="946" height="498" alt="image" src="https://github.com/user-attachments/assets/362c50c8-de41-499d-8f52-ddbdad3fc6ae" />
 
 <img width="947" height="499" alt="image" src="https://github.com/user-attachments/assets/c00219eb-5760-45af-8f18-cf8ffc91386a" />
-## Tech Stack
 
+
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
